@@ -1,0 +1,271 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #FFB6C1;
+    min-height: 100vh;
+    color: #a31545;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.93);
+    padding: 35px 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(190, 30, 80, 0.18);
+}
+
+section {
+    width: 100%;
+}
+
+#message {
+    display: none;
+}
+
+
+/* HEADINGS */
+
+h1 {
+    color: #d4145a;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+h2 {
+    color: #c2185b;
+    font-size: 21px;
+    margin: 20px 0;
+}
+
+h3 {
+    color: #d4145a;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+
+/* HEART ANIMATION */
+
+.heart {
+    font-size: 45px;
+    margin: 15px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+/* MAIN PHOTOS */
+
+.main-photo {
+    width: 100%;
+    max-width: 350px;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 5px 20px rgba(190, 30, 80, 0.2);
+}
+
+.memory-photo {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 18px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 5px 20px rgba(190, 30, 80, 0.2);
+}
+
+
+/* SURPRISE BUTTON */
+
+button {
+    background: linear-gradient(135deg, #ff4d79, #d4145a);
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(212, 20, 90, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #bd104d;
+}
+
+
+/* SONG SECTION */
+
+.music-player {
+    margin: 25px auto;
+    padding: 28px 20px;
+    background: #fff0f5;
+    border: 1px solid #ffb6c1;
+    border-radius: 20px;
+    max-width: 480px;
+}
+
+.music-player h3 {
+    color: #d4145a;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.play-song-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff4d79, #d4145a);
+    color: white;
+    text-decoration: none;
+    padding: 16px 25px;
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(212, 20, 90, 0.25);
+    transition: 0.3s;
+}
+
+.play-song-btn:hover {
+    transform: scale(1.06);
+    background: #bd104d;
+}
+
+
+/* FIRST SELFIE SECTION */
+
+.selfie-section {
+    margin: 35px auto;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 22px;
+    border: 1px solid #ffb6c1;
+    max-width: 520px;
+}
+
+.selfie-section h2 {
+    margin-bottom: 20px;
+}
+
+.first-selfie {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 22px;
+    border: 3px solid #FFB6C1;
+    box-shadow: 0 8px 25px rgba(190, 30, 80, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.first-selfie:hover {
+    transform: scale(1.02);
+}
+
+.selfie-caption {
+    color: #c2185b;
+    font-size: 16px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+
+/* LOVE MESSAGE */
+
+.message-text {
+    margin: 30px auto;
+    max-width: 600px;
+}
+
+.message-text p {
+    background: #fff0f5;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #e83e70;
+    text-align: left;
+}
+
+
+/* FINAL MESSAGE */
+
+.final-message {
+    font-size: 35px;
+    color: #e91e63;
+    margin: 25px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    h3 {
+        font-size: 19px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .final-message {
+        font-size: 27px;
+    }
+
+    .play-song-btn {
+        font-size: 14px;
+        padding: 14px 18px;
+    }
+
+    .selfie-section {
+        padding: 15px;
+    }
+}
